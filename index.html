@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الحضور والانصراف</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginPage">
+  <h2>تسجيل الدخول</h2>
+  <input type="text" id="username" placeholder="اسم المستخدم">
+  <input type="password" id="password" placeholder="كلمة المرور">
+  <button onclick="login()">دخول</button>
+</div>
+
+<div id="attendancePage" style="display:none;">
+  <h2 id="welcome"></h2>
+  <p id="today"></p>
+  <button onclick="markAttendance('حضور')">تسجيل حضور</button>
+  <button onclick="markAttendance('انصراف')">تسجيل انصراف</button>
+
+  <h3>سجل اليوم</h3>
+  <table id="logTable">
+    <thead>
+      <tr>
+        <th>النوع</th>
+        <th>الوقت</th>
+        <th>الموقع</th>
+        <th>الصورة</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
